@@ -1,0 +1,6 @@
+{
+  "name": "Abeiku Farms",
+  "description": "Premium modern agricultural e-commerce marketplace delivering fresh farm produce.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
